@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirti - The Bestest Person</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 900px;
+            width: 100%;
+            overflow: hidden;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .header p {
+            font-size: 1.5em;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .message {
+            padding: 40px;
+            text-align: center;
+            font-size: 1.3em;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        .message p {
+            margin: 15px 0;
+        }
+
+        .highlights {
+            color: #764ba2;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            background: #f8f9fa;
+        }
+
+        .photo-frame {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .photo-frame:hover {
+            transform: scale(1.05);
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .qr-section {
+            padding: 40px;
+            text-align: center;
+            background: white;
+        }
+
+        .qr-section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+
+        #qrcode {
+            display: inline-block;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        .footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .footer p {
+            margin: 10px 0;
+            font-style: italic;
+        }
+
+        .heart {
+            color: #ff1493;
+            animation: heartbeat 0.6s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+        }
+
+        .stars {
+            font-size: 2em;
+            margin: 20px 0;
+            letter-spacing: 10px;
+            animation: twinkle 1.5s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .message {
+                font-size: 1.1em;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💖 KIRTI 💖</h1>
+            <p>The Bestest Person in My Life</p>
+        </div>
+
+        <div class="message">
+            <div class="stars">✨ ⭐ ✨</div>
+            <p>Dear <span class="highlights">Kirti</span>,</p>
+            <p>I just wanted to take a moment to tell you something that's been on my heart...</p>
+            <p><span class="highlights">You are the bestest person in my life!</span></p>
+            <p>Your warmth, your kindness, your beautiful smile, and the way you make every moment special means everything to me. You bring so much joy, light, and love wherever you go.</p>
+            <p>Thank you for being <span class="highlights">absolutely amazing</span> <span class="heart">❤️</span></p>
+            <p>I'm so grateful to have you in my life!</p>
+            <div class="stars">✨ ⭐ ✨</div>
+        </div>
+
+        <div class="gallery">
+            <div class="photo-frame">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='300'%3E%3Crect fill='%23667eea' width='200' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle'%3EPhoto 1%3C/text%3E%3C/svg%3E" alt="Kirti Photo 1">
+            </div>
+            <div class="photo-frame">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='300'%3E%3Crect fill='%23764ba2' width='200' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle'%3EPhoto 2%3C/text%3E%3C/svg%3E" alt="Kirti Photo 2">
+            </div>
+            <div class="photo-frame">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='300'%3E%3Crect fill='%23f093fb' width='200' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle'%3EPhoto 3%3C/text%3E%3C/svg%3E" alt="Kirti Photo 3">
+            </div>
+            <div class="photo-frame">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='300'%3E%3Crect fill='%234facfe' width='200' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle'%3EPhoto 4%3C/text%3E%3C/svg%3E" alt="Kirti Photo 4">
+            </div>
+        </div>
+
+        <div class="qr-section">
+            <h2>Scan to Share this Message 📱</h2>
+            <div id="qrcode"></div>
+        </div>
+
+        <div class="footer">
+            <p>With all my love and appreciation 💖</p>
+            <p>~ Your Special Friend</p>
+        </div>
+    </div>
+
+    <script>
+        // Play pop sound when page loads
+        function playPopSound() {
+            // Create an audio context for the pop sound
+            const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+            
+            // Create oscillator for pop sound
+            const oscillator = audioContext.createOscillator();
+            const gainNode = audioContext.createGain();
+            
+            oscillator.connect(gainNode);
+            gainNode.connect(audioContext.destination);
+            
+            // Pop sound effect settings
+            oscillator.frequency.setValueAtTime(150, audioContext.currentTime);
+            oscillator.frequency.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.1);
+            
+            gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
+            gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.1);
+            
+            oscillator.start(audioContext.currentTime);
+            oscillator.stop(audioContext.currentTime + 0.1);
+        }
+
+        // Play sound on page load (after user interaction)
+        window.addEventListener('load', function() {
+            setTimeout(() => {
+                playPopSound();
+            }, 500);
+        });
+
+        // Generate QR code
+        function generateQRCode() {
+            // Get the current page URL
+            const pageUrl = window.location.href;
+            
+            // Clear previous QR code if any
+            const qrcodeContainer = document.getElementById('qrcode');
+            qrcodeContainer.innerHTML = '';
+            
+            // Generate new QR code
+            new QRCode(qrcodeContainer, {
+                text: pageUrl,
+                width: 300,
+                height: 300,
+                colorDark: '#667eea',
+                colorLight: '#ffffff',
+                correctLevel: QRCode.CorrectLevel.H
+            });
+        }
+
+        // Generate QR code when page loads
+        window.addEventListener('load', generateQRCode);
+    </script>
+</body>
+</html>
